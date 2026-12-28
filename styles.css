@@ -862,7 +862,22 @@ dialog legend {
   .category .logo { width: 7.75rem; padding-inline: .55rem; font-size: .72rem; }
   .category .header-contact { padding-inline: 1rem; font-size: .88rem; }
 }
-.category main.wrap, .tea-table { padding-block: var(--page-space); }
+.back-row { display: flex; padding-top: .75rem; }
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+  min-height: 44px;
+  padding: .5rem .875rem;
+  border: 1px solid currentColor;
+  border-radius: 2rem;
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.back-home:focus-visible { outline-color: var(--accent); }
+.category main.wrap, .tea-table { padding-block: .875rem var(--page-space); }
 .category main { overflow-wrap: anywhere; }
 .category main :where(img, figure, header, section, article, aside, div) { min-width: 0; }
 .category h1 {
@@ -1212,7 +1227,7 @@ dialog legend {
 
 /* Dessert: a berry-coloured guide to the parent menus */
 .berry { --accent: #912451; --paper: #fff7f9; --rule: #e7bdcc; }
-.berry main.wrap { max-width: 66rem; }
+.berry main.wrap, .berry .back-row { max-width: 66rem; }
 .dessert-heading {
   display: grid;
   grid-template-columns: .8fr 1fr;
@@ -1348,7 +1363,7 @@ dialog legend {
 }
 @media (max-width: 48rem) {
   .tea-table, .break-plan .wrap, .break-plan dl { grid-template-columns: 1fr; }
-  .tea-table { max-width: 34rem; }
+  .tea-table, .coffee .back-row { max-width: 34rem; }
   .break-plan dl { gap: 1.3rem; }
   .coffee .break-plan .button { grid-area: auto; justify-self: start; }
 }
